@@ -5,12 +5,19 @@ h1{     color: brown;
 h3{font-family: 'Samarkan', sans-serif;
      color: white;}
 
-body{
-    background-image: url(cg.JPG);
-    
-
-    
+html, body {
+    height: 100%;
+    margin: 0;
 }
+
+body {
+    background-image: url(cg.JPG), url(ganjifacards.jpg);
+    background-repeat: repeat, no-repeat;
+    background-position: 0 0, center bottom;
+    background-size: cover, cover;  /* First covers/repeats to fill, second covers once */
+    min-height: 100vh;
+}
+
 
 .head{
     background-color: yellow;
